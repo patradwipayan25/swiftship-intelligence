@@ -1,0 +1,69 @@
+{
+  "total_cents": 372050,
+  "exceptions": 35,
+  "sla_breaches": 15,
+  "sla_eligible": 61,
+  "sla_rate": 0.2459016393442623,
+  "overcharges": 13,
+  "billing_exposure_cents": 199550,
+  "estimated_cents": 172500,
+  "by_type": [
+    {
+      "type": "Billing overcharge",
+      "count": 13,
+      "impact_cents": 161000
+    },
+    {
+      "type": "SLA breach",
+      "count": 15,
+      "impact_cents": 159500
+    },
+    {
+      "type": "Orphan or conflict",
+      "count": 3,
+      "impact_cents": 41550
+    },
+    {
+      "type": "Stalled shipment",
+      "count": 4,
+      "impact_cents": 10000
+    }
+  ],
+  "by_carrier": [
+    {
+      "carrier": "NorthStar",
+      "count": 12,
+      "impact_cents": 141000
+    },
+    {
+      "carrier": "BlueRoute",
+      "count": 13,
+      "impact_cents": 121550
+    },
+    {
+      "carrier": "MetroSwift",
+      "count": 10,
+      "impact_cents": 109500
+    }
+  ],
+  "as_of": "2026-12-30T12:00:00+00:00",
+  "ingestion_first": {
+    "accepted": 379,
+    "duplicate": 4,
+    "quarantined": 4,
+    "replayed": 0
+  },
+  "ingestion_replay": {
+    "accepted": 0,
+    "duplicate": 0,
+    "quarantined": 0,
+    "replayed": 387
+  },
+  "table_counts": {
+    "orders": 64,
+    "tracking": 249,
+    "invoices": 66,
+    "raw_records": 383,
+    "quarantine": 4
+  }
+}

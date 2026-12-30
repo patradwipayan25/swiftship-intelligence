@@ -1,0 +1,614 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "SS-0001",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0001",
+    "amount": "$155.00",
+    "invoiced_at": "07/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "SS-0002",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0002",
+    "amount": "INR 14,166.67",
+    "invoiced_at": "2026-12-10 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "SS-0003",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0003",
+    "amount": "USD 185.00",
+    "invoiced_at": "2026-12-13T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "SS-0004",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0004",
+    "amount": "EUR 181.82",
+    "invoiced_at": "16/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "SS-0005",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0005",
+    "amount": "$215.00",
+    "invoiced_at": "2026-12-19 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "SS-0006",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0006",
+    "amount": "INR 19,166.67",
+    "invoiced_at": "2026-12-22T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "SS-0007",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0007",
+    "amount": "USD 335.00",
+    "invoiced_at": "25/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "SS-0008",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0008",
+    "amount": "EUR 236.36",
+    "invoiced_at": "2026-12-28 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "SS-0009",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0009",
+    "amount": "$275.00",
+    "invoiced_at": "2026-12-06T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "SS-0010",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0010",
+    "amount": "INR 24,166.67",
+    "invoiced_at": "09/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "SS-0011",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0011",
+    "amount": "USD 140.00",
+    "invoiced_at": "2026-12-29 16:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "SS-0012",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0012",
+    "amount": "EUR 140.91",
+    "invoiced_at": "2026-12-15T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "SS-0013",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0013",
+    "amount": "$170.00",
+    "invoiced_at": "18/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "SS-0014",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0014",
+    "amount": "INR 22,916.67",
+    "invoiced_at": "2026-12-21 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "SS-0015",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0015",
+    "amount": "USD 200.00",
+    "invoiced_at": "2026-12-24T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "SS-0016",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0016",
+    "amount": "EUR 195.45",
+    "invoiced_at": "27/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "SS-0017",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0017",
+    "amount": "$230.00",
+    "invoiced_at": "2026-12-05 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "SS-0018",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0018",
+    "amount": "INR 20,416.67",
+    "invoiced_at": "2026-12-08T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "SS-0019",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0019",
+    "amount": "USD 260.00",
+    "invoiced_at": "11/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "SS-0020",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0020",
+    "amount": "EUR 250.00",
+    "invoiced_at": "2026-12-14 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "SS-0021",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0021",
+    "amount": "$380.00",
+    "invoiced_at": "2026-12-17T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "SS-0022",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0022",
+    "amount": "INR 11,666.67",
+    "invoiced_at": "29/12/2026 16:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "SS-0023",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0023",
+    "amount": "USD 155.00",
+    "invoiced_at": "2026-12-23 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "SS-0024",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0024",
+    "amount": "EUR 154.55",
+    "invoiced_at": "2026-12-26T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "SS-0025",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0025",
+    "amount": "$185.00",
+    "invoiced_at": "04/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "SS-0026",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0026",
+    "amount": "INR 16,666.67",
+    "invoiced_at": "2026-12-07 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "SS-0027",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0027",
+    "amount": "USD 215.00",
+    "invoiced_at": "2026-12-10T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "SS-0028",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0028",
+    "amount": "EUR 290.91",
+    "invoiced_at": "13/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "SS-0029",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0029",
+    "amount": "$245.00",
+    "invoiced_at": "2026-12-16 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "SS-0030",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0030",
+    "amount": "INR 21,666.67",
+    "invoiced_at": "2026-12-19T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "SS-0031",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0031",
+    "amount": "USD 275.00",
+    "invoiced_at": "22/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "SS-0032",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0032",
+    "amount": "EUR 263.64",
+    "invoiced_at": "2026-12-25 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "SS-0033",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0033",
+    "amount": "$140.00",
+    "invoiced_at": "2026-12-29T16:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "SS-0034",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0034",
+    "amount": "INR 12,916.67",
+    "invoiced_at": "06/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "SS-0035",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0035",
+    "amount": "USD 260.00",
+    "invoiced_at": "2026-12-09 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "SS-0036",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0036",
+    "amount": "EUR 168.18",
+    "invoiced_at": "2026-12-12T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "SS-0037",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0037",
+    "amount": "$200.00",
+    "invoiced_at": "15/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "SS-0038",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0038",
+    "amount": "INR 17,916.67",
+    "invoiced_at": "2026-12-18 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "SS-0039",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0039",
+    "amount": "USD 230.00",
+    "invoiced_at": "2026-12-21T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "SS-0040",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0040",
+    "amount": "EUR 222.73",
+    "invoiced_at": "24/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "SS-0041",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0041",
+    "amount": "$260.00",
+    "invoiced_at": "2026-12-27 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "SS-0042",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0042",
+    "amount": "INR 30,416.67",
+    "invoiced_at": "2026-12-05T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "SS-0043",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0043",
+    "amount": "USD 290.00",
+    "invoiced_at": "08/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "SS-0044",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0044",
+    "amount": "EUR 127.27",
+    "invoiced_at": "2026-12-29 16:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "SS-0045",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0045",
+    "amount": "$155.00",
+    "invoiced_at": "2026-12-14T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "SS-0046",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0046",
+    "amount": "INR 14,166.67",
+    "invoiced_at": "17/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "SS-0047",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0047",
+    "amount": "USD 185.00",
+    "invoiced_at": "2026-12-20 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "SS-0048",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0048",
+    "amount": "EUR 181.82",
+    "invoiced_at": "2026-12-23T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "SS-0049",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0049",
+    "amount": "$305.00",
+    "invoiced_at": "26/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "SS-0050",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0050",
+    "amount": "INR 19,166.67",
+    "invoiced_at": "2026-12-04 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "SS-0051",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0051",
+    "amount": "USD 245.00",
+    "invoiced_at": "2026-12-07T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "SS-0052",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0052",
+    "amount": "EUR 236.36",
+    "invoiced_at": "10/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "SS-0053",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0053",
+    "amount": "$275.00",
+    "invoiced_at": "2026-12-13 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "SS-0054",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0054",
+    "amount": "INR 24,166.67",
+    "invoiced_at": "2026-12-16T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "SS-0055",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0055",
+    "amount": "USD 140.00",
+    "invoiced_at": "29/12/2026 16:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "SS-0056",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0056",
+    "amount": "EUR 222.73",
+    "invoiced_at": "2026-12-22 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0057",
+    "order_id": "SS-0057",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0057",
+    "amount": "$170.00",
+    "invoiced_at": "2026-12-25T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "SS-0058",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0058",
+    "amount": "INR 15,416.67",
+    "invoiced_at": "28/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0059",
+    "order_id": "SS-0059",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0059",
+    "amount": "USD 200.00",
+    "invoiced_at": "2026-12-06 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "SS-0060",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0060",
+    "amount": "EUR 195.45",
+    "invoiced_at": "2026-12-09T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0061",
+    "order_id": "SS-0061",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0061",
+    "amount": "$230.00",
+    "invoiced_at": "12/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0062",
+    "order_id": "SS-0062",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-SS-0062",
+    "amount": "INR 20,416.67",
+    "invoiced_at": "2026-12-15 05:00:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0063",
+    "order_id": "SS-0063",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0063",
+    "amount": "USD 350.00",
+    "invoiced_at": "2026-12-18T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0064",
+    "order_id": "SS-0064",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0064",
+    "amount": "EUR 250.00",
+    "invoiced_at": "21/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "SS-0003",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0003",
+    "amount": "USD 185.00",
+    "invoiced_at": "2026-12-13T05:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-DUP-0006",
+    "order_id": "SS-0006",
+    "carrier": "MetroSwift",
+    "charge_ref": "SHIP-SS-0006",
+    "amount": "INR 19,166.67",
+    "invoiced_at": "2026-12-29T09:00:00Z",
+    "refund_claim": "USD 0.00"
+  },
+  {
+    "invoice_id": "INV-ORPHAN",
+    "order_id": "SS-UNKNOWN",
+    "carrier": "BlueRoute",
+    "charge_ref": "SHIP-UNKNOWN",
+    "amount": "USD 385.50",
+    "invoiced_at": "2026-12-28T12:00:00Z",
+    "refund_claim": "USD 0"
+  },
+  {
+    "invoice_id": "INV-BAD",
+    "order_id": "SS-0001",
+    "carrier": "NorthStar",
+    "charge_ref": "SHIP-SS-0001",
+    "amount": "XYZ 99",
+    "invoiced_at": "07/12/2026 05:00",
+    "refund_claim": "USD 0.00"
+  }
+]
